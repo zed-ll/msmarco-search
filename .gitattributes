@@ -1,0 +1,8 @@
+# 统一使用 LF 行尾：shell 脚本与 Python 在 Linux 服务器上运行，
+# 避免 Windows 检出时被转成 CRLF。
+* text=auto eol=lf
+*.gz binary
+*.png binary
+*.npy binary
+*.parquet binary
+*.faiss binary

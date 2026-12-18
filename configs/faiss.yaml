@@ -1,0 +1,9 @@
+index_type: flatip
+metric: inner_product
+hnsw_m: 32
+hnsw_ef_construction: 200
+hnsw_ef_search: 128
+ivf_nlist: 4096
+ivf_nprobe: 32
+pq_m: 64
+train_sample_size: 200000

@@ -1,0 +1,54 @@
+{
+  "input_files": {
+    "collection": {
+      "path": "data/raw/collection.tsv",
+      "size_bytes": 3061567852,
+      "sha256": "86e0c5820be6b22280337a67e54cbb626645453d9ac3c377bac45abb81c5653d"
+    },
+    "queries_train": {
+      "path": "data/raw/queries.train.tsv",
+      "size_bytes": 35157438,
+      "sha256": "4583ebd42180bf0de26a06024d4679fdf627f33cce4b0048ae4c6fc85254506a"
+    },
+    "queries_dev": {
+      "path": "data/raw/queries.dev.small.tsv",
+      "size_bytes": 290193,
+      "sha256": "f4f71fa87b6be4fb968cca2b8f8554c4ebd003e6c3488af3ac1cc5629c3de189"
+    },
+    "qrels_train": {
+      "path": "data/raw/qrels.train.tsv",
+      "size_bytes": 10589532,
+      "sha256": "641b3c9391ea19e4a3d9e3284299f07be6725ff2dd11591a3d4d3f293db17cf2"
+    },
+    "qrels_dev": {
+      "path": "data/raw/qrels.dev.small.tsv",
+      "size_bytes": 143300,
+      "sha256": "ddc607dbe7b748d7168e8675a242f0811d47febaa2e69d3af09d7ab249c68d7e"
+    }
+  },
+  "collection": {
+    "rows": 8841823,
+    "unique_pids": 8841823,
+    "duplicate_pids": 0
+  },
+  "queries": {
+    "train": 808731,
+    "dev": 6980
+  },
+  "qrels": {
+    "train_qids": 502939,
+    "dev_qids": 6980,
+    "train_rows": 532751,
+    "dev_rows": 7437
+  },
+  "checks": {
+    "train_dev_query_overlap_count": 0,
+    "train_qrels_missing_query_count": 0,
+    "dev_qrels_missing_query_count": 0,
+    "qrel_pid_count": 523598,
+    "qrels_missing_collection_pid_count": 0,
+    "qrels_missing_collection_pid_preview": []
+  },
+  "passed": true,
+  "failures": []
+}

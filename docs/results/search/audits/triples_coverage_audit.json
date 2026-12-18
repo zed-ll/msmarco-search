@@ -1,0 +1,99 @@
+{
+  "qrels_train_qids": 502939,
+  "qids_with_positive_label": 502939,
+  "triples_unique_qids": 502930,
+  "missing_qids": [
+    "1078982",
+    "129844",
+    "140329",
+    "197820",
+    "205266",
+    "48509",
+    "502557",
+    "522517",
+    "56573"
+  ],
+  "missing_count": 9,
+  "details": {
+    "1078982": {
+      "in_queries_train": true,
+      "query_text": "wonderful.in.spanish",
+      "empty_query_text": false,
+      "positives_in_qrels": 1,
+      "bm25_train_run_hits": 0
+    },
+    "129844": {
+      "in_queries_train": true,
+      "query_text": "define:semordnilap",
+      "empty_query_text": false,
+      "positives_in_qrels": 1,
+      "bm25_train_run_hits": 0
+    },
+    "140329": {
+      "in_queries_train": true,
+      "query_text": "defintiion of taiolors",
+      "empty_query_text": false,
+      "positives_in_qrels": 1,
+      "bm25_train_run_hits": 0
+    },
+    "197820": {
+      "in_queries_train": true,
+      "query_text": "gülcan önel",
+      "empty_query_text": false,
+      "positives_in_qrels": 1,
+      "bm25_train_run_hits": 0
+    },
+    "205266": {
+      "in_queries_train": true,
+      "query_text": "hopefullymeaning",
+      "empty_query_text": false,
+      "positives_in_qrels": 1,
+      "bm25_train_run_hits": 0
+    },
+    "48509": {
+      "in_queries_train": true,
+      "query_text": "bali.visa on.arrival",
+      "empty_query_text": false,
+      "positives_in_qrels": 1,
+      "bm25_train_run_hits": 0
+    },
+    "502557": {
+      "in_queries_train": true,
+      "query_text": "standingdefinition",
+      "empty_query_text": false,
+      "positives_in_qrels": 1,
+      "bm25_train_run_hits": 0
+    },
+    "522517": {
+      "in_queries_train": true,
+      "query_text": "tootlesdefinition",
+      "empty_query_text": false,
+      "positives_in_qrels": 1,
+      "bm25_train_run_hits": 0
+    },
+    "56573": {
+      "in_queries_train": true,
+      "query_text": "broncos.schedule",
+      "empty_query_text": false,
+      "positives_in_qrels": 1,
+      "bm25_train_run_hits": 0
+    }
+  },
+  "classification": {
+    "not_in_queries_train": [],
+    "empty_query_text": [],
+    "no_bm25_hits": [
+      "1078982",
+      "129844",
+      "140329",
+      "197820",
+      "205266",
+      "48509",
+      "502557",
+      "522517",
+      "56573"
+    ],
+    "hits_but_no_negative_candidates": []
+  },
+  "note": "triples are built from BM25 top-100 after excluding qrels positives (negatives-per-query=1). Classification above states the exact reason for every missing qid; nothing is silently ignored."
+}

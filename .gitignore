@@ -1,0 +1,12 @@
+# 原始数据、处理后数据、模型与索引不进 Git
+data/
+artifacts/
+checkpoints/
+# 单元测试的流式 smoke agent 工作目录（运行时生成）
+work/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.log

@@ -1,0 +1,51 @@
+# 所有路径相对项目根目录。下载前请按官方页面核验 URL 与许可证。
+data_root: data
+raw_dir: data/raw
+processed_dir: data/processed
+artifact_dir: artifacts
+
+downloads:
+  collection_and_queries:
+    url: https://msmarco.z22.web.core.windows.net/msmarcoranking/collectionandqueries.tar.gz
+    filename: collectionandqueries.tar.gz
+    # 服务器实测值；用于固定本次数据版本。
+    sha256: "decac356eb8cc5b9cea2e30b8738dc6f367e4147aaefe8fc7526ddda382fd2fc"
+  train_qrels:
+    url: https://msmarco.z22.web.core.windows.net/msmarcoranking/qrels.train.tsv
+    filename: qrels.train.tsv
+    # 服务器实测值。
+    sha256: "641b3c9391ea19e4a3d9e3284299f07be6725ff2dd11591a3d4d3f293db17cf2"
+  dev_qrels:
+    url: https://msmarco.z22.web.core.windows.net/msmarcoranking/qrels.dev.small.tsv
+    filename: qrels.dev.small.tsv
+    # 服务器实测值。
+    sha256: "ddc607dbe7b748d7168e8675a242f0811d47febaa2e69d3af09d7ab249c68d7e"
+  trec2020_queries:
+    # 官方 TREC DL 2020 passage topic；压缩包解压后改为本项目统一的文件名。
+    url: https://msmarco.z22.web.core.windows.net/msmarcoranking/msmarco-test2020-queries.tsv.gz
+    filename: msmarco-test2020-queries.tsv.gz
+    extract_to: queries.trec-dl-2020.tsv
+    # 服务器实测值（压缩文件）。
+    sha256: "0c749b29fd8ca0ccbf129a1bdd283e4081d6c49e96d6bf6290ba554d5d71f7f1"
+  trec2020_qrels:
+    # NIST 官方四级 passage qrels；下载后直接以统一文件名保存。
+    url: https://trec.nist.gov/data/deep/2020qrels-pass.txt
+    filename: qrels.trec-dl-2020.tsv
+    # 服务器实测值。
+    sha256: "60d4c34561f9687f8f73e0a752ba80ab80159b3e9c1bedd0a351f747ed6f5684"
+
+files:
+  collection: data/raw/collection.tsv
+  queries_train: data/raw/queries.train.tsv
+  queries_dev: data/raw/queries.dev.small.tsv
+  qrels_train: data/raw/qrels.train.tsv
+  qrels_dev: data/raw/qrels.dev.small.tsv
+  queries_trec2020: data/raw/queries.trec-dl-2020.tsv
+  qrels_trec2020: data/raw/qrels.trec-dl-2020.tsv
+
+# MS MARCO dev qrels 的正例标签是 1。TREC passage qrels 的 1 表示“Related”
+# 而不是回答问题；其二值 Recall/MRR 固定用 rel >= 2，nDCG 一直使用原始分级标签。
+# 这两个阈值是评测协议的一部分，不能在 TREC 测试后更改。
+binary_relevance_thresholds:
+  ms_marco_dev: 1
+  trec_dl_passage: 2
